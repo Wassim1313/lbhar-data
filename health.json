@@ -1,0 +1,13 @@
+{
+ "last_run_utc": "2026-12-05T14:09+00:00",
+ "runner": "pc",
+ "forecast_utc": "2026-12-05T14:08+00:00",
+ "sat_sst": "2026-12-03",
+ "sat_age_days": 2,
+ "steps": {
+  "net": 1,
+  "ocean": 1,
+  "forecast": 1,
+  "build": 1
+ }
+}
